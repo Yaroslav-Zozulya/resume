@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="color-scheme" content="light"/>
+  <title>Yaroslav Zozulya — Resume</title>
+  <link rel="stylesheet" href="resume-yaroslav-zozulya.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <div class="header">
+    <h1>Yaroslav Zozulya</h1>
+    <div class="title">Fullstack / Backend Developer</div>
+    <div class="contacts">
+      <span>my.dev.stories@gmail.com</span>
+      <span>+38 (097) 835-61-95</span>
+      <span>Ukraine (open to relocation)</span>
+      <a href="https://github.com/Yaroslav-Zozulya" target="_blank">github.com/Yaroslav-Zozulya</a>
+      <a href="https://www.linkedin.com/in/yaroslav-zozulya-66b285222/" target="_blank">linkedin.com/in/yaroslav-zozulya-66b285222</a>
+    </div>
+  </div>
+
+  <!-- SUMMARY -->
+  <div class="section">
+    <div class="section-title">Summary</div>
+    <p class="summary">
+      Fullstack developer with 4+ years of experience building production web applications.
+      Currently building Web3 platform APIs with NestJS, PostgreSQL, Redis, and Docker.
+      Hands-on experience with DDD architecture, authentication systems (JWT, 2FA, OAuth2),
+      blockchain integrations, and performance optimization. Comfortable owning features end-to-end
+      and working independently in fast-paced teams.
+    </p>
+  </div>
+
+  <!-- EXPERIENCE -->
+  <div class="section">
+    <div class="section-title">Experience</div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-title">Backend Developer &nbsp;<span class="job-company">· Rod Software</span></span>
+        <span class="job-date">Dec 2025 – Present</span>
+      </div>
+      <ul>
+        <li>Building REST API for a Web3 platform processing blockchain transactions across Ethereum, Solana, Tron, Polygon and other networks.</li>
+        <li>Designed and implemented modular DDD architecture in NestJS — clean separation of domain, application, and infrastructure layers.</li>
+        <li>Developed multi-strategy auth system: JWT with refresh rotation, 2FA (TOTP), Google OAuth2, API keys, and role-based access control.</li>
+        <li>Integrated PostgreSQL (TypeORM), Redis for caching and rate limiting, BullMQ for async job processing.</li>
+        <li>Maintained Docker / Docker Compose setup for local development and production deployments.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-title">Fullstack Developer &nbsp;<span class="job-company">· DevIT Group</span></span>
+        <span class="job-date">2024 - 2025</span>
+      </div>
+      <ul>
+        <li>Reduced API filter response time from ~5s to ~1s by replacing direct Strapi queries with a Redis caching layer via custom Express middleware.</li>
+        <li>Designed data sync pipeline: Strapi → Redis on app startup; all filtering served from in-memory cache without hitting the CMS.</li>
+        <li>Extended Docker Compose infrastructure, added new services to the development environment.</li>
+        <li>Developed new pages and features on Next.js frontend.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-title">Fullstack Mentor &nbsp;<span class="job-company">· GoIT</span></span>
+        <span class="job-date">2022 – 2024</span>
+      </div>
+      <ul>
+        <li>Conducted lectures on HTML/CSS, JavaScript, and Node.js for fullstack development course.</li>
+        <li>Reviewed student code, provided technical feedback, supported 100+ students through the learning process.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-title">Fullstack Developer &nbsp;<span class="job-company">· Freelance (Side projects)</span></span>
+        <span class="job-date">2022 – Present</span>
+      </div>
+      <ul>
+        <li>Built e-commerce and business web applications for clients using Next.js, Strapi, PostgreSQL, MongoDB, Railway, and Cloudflare.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-title">Frontend Developer &nbsp;<span class="job-company">· Aweb.ru</span></span>
+        <span class="job-date">2021 – 2022</span>
+      </div>
+      <ul>
+        <li>Developed UI components and mobile-responsive layouts; worked with various CMS platforms.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-title">Project Manager &nbsp;<span class="job-company">· Proxy-sale.com</span></span>
+        <span class="job-date">2018 – 2021</span>
+      </div>
+      <ul>
+        <li>Wrote technical specifications, managed bug tracking and task delegation across development teams for proxysale.com and proxy-seller.com.</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- SKILLS -->
+  <div class="section">
+    <div class="section-title">Technical Skills</div>
+    <div class="skills-grid">
+      <span class="label">Languages</span>
+      <span>TypeScript, JavaScript</span>
+
+      <span class="label">Backend</span>
+      <span>NestJS, Express, Node.js, REST API</span>
+
+      <span class="label">Frontend</span>
+      <span>Next.js, React, Tailwind CSS, SASS</span>
+
+      <span class="label">Databases</span>
+      <span>PostgreSQL, MongoDB, Redis</span>
+
+      <span class="label">ORM / ODM</span>
+      <span>TypeORM, Mongoose</span>
+
+      <span class="label">Auth</span>
+      <span>JWT, OAuth2 (Google), 2FA (TOTP), RBAC, API Keys</span>
+
+      <span class="label">Testing</span>
+      <span>Jest, Supertest, @nestjs/testing, unit &amp; e2e</span>
+
+      <span class="label">Infrastructure</span>
+      <span>Docker, Docker Compose, Railway, Cloudflare</span>
+
+      <span class="label">CI/CD</span>
+      <span>GitHub Actions</span>
+
+      <span class="label">Other</span>
+      <span>BullMQ, Strapi, Git, Web3 integrations</span>
+    </div>
+  </div>
+
+  <!-- EDUCATION + LANGUAGES -->
+  <div class="two-col">
+  
+    <div class="section">
+      <div class="section-title">Languages</div>
+      <div class="languages">
+        <div>English — B2 (Upper-Intermediate)</div>
+        <div>Ukrainian — Native</div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
