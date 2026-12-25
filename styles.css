@@ -162,8 +162,10 @@ body {
   body { padding: 24px 36px; }
   a { color: #1a1a1a !important; }
 
-  /* Не разрывать секцию между страницами */
-  .section {
+  /* Компактные секции могут разрываться, но Experience — большая, пусть перетекает */
+  .summary,
+  .skills-grid,
+  .languages {
     break-inside: avoid;
     page-break-inside: avoid;
   }

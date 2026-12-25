@@ -12,12 +12,11 @@
   <!-- HEADER -->
   <div class="header">
     <h1>Yaroslav Zozulya</h1>
-    <div class="title">Fullstack / Backend Developer</div>
+    <div class="title">Full-Stack Developer · Next.js / Node.js / TypeScript · AI Integrations</div>
     <div class="contacts">
       <span>my.dev.stories@gmail.com</span>
       <span>+38 (097) 835-61-95</span>
-      <span>Ukraine (open to relocation)</span>
-      <a href="https://github.com/Yaroslav-Zozulya" target="_blank">github.com/Yaroslav-Zozulya</a>
+      <span>Albania, remote (CET)</span>
       <a href="https://www.linkedin.com/in/yaroslav-zozulya-66b285222/" target="_blank">linkedin.com/in/yaroslav-zozulya-66b285222</a>
     </div>
   </div>
@@ -26,11 +25,10 @@
   <div class="section">
     <div class="section-title">Summary</div>
     <p class="summary">
-      Fullstack developer with 4+ years of experience building production web applications.
-      Currently building Web3 platform APIs with NestJS, PostgreSQL, Redis, and Docker.
-      Hands-on experience with DDD architecture, authentication systems (JWT, 2FA, OAuth2),
-      blockchain integrations, and performance optimization. Comfortable owning features end-to-end
-      and working independently in fast-paced teams.
+      Full-stack developer with 4+ years of experience in TypeScript, Next.js, React, Node.js and Express.
+      Currently building an AI assistant on Claude Managed Agents that answers website visitors from the
+      company's own content and turns interest into leads. Hands-on with retrieval, embeddings, agent tools
+      and evaluation, as well as performance and CMS work on a production website. Use Claude Code daily.
     </p>
   </div>
 
@@ -40,59 +38,50 @@
 
     <div class="job">
       <div class="job-header">
-        <span class="job-title">Backend Developer &nbsp;<span class="job-company">· Rod Software</span></span>
-        <span class="job-date">Dec 2025 – Present</span>
+        <span class="job-title">Full-Stack Developer &nbsp;<span class="job-company">· DevIT Group</span></span>
+        <span class="job-date">2024 – Present</span>
       </div>
       <ul>
-        <li>Building REST API for a Web3 platform processing blockchain transactions across Ethereum, Solana, Tron, Polygon and other networks.</li>
-        <li>Designed and implemented modular DDD architecture in NestJS — clean separation of domain, application, and infrastructure layers.</li>
-        <li>Developed multi-strategy auth system: JWT with refresh rotation, 2FA (TOTP), Google OAuth2, API keys, and role-based access control.</li>
-        <li>Integrated PostgreSQL (TypeORM), Redis for caching and rate limiting, BullMQ for async job processing.</li>
-        <li>Maintained Docker / Docker Compose setup for local development and production deployments.</li>
+        <li>Built an AI assistant for the company website on Claude Managed Agents: it answers only from company content, cites source pages and shows a contact form when a visitor wants to start a project.</li>
+        <li>Built the knowledge base sync from Strapi and translation files to an Anthropic Memory Store: webhooks update single entries, a nightly job checks everything, and only changed files are rewritten.</li>
+        <li>Compared two assistant architectures, Memory Store and PostgreSQL full-text search, on 28 test questions. Both answered 27 correctly; the comparison of quality, speed and cost informed the final choice.</li>
+        <li>Prototyped semantic search for the project portfolio with multilingual embeddings, a reranker and a vector index in Redis.</li>
+        <li>Automated daily reports: a scheduled Claude task drafts them from git commits and Claude Code sessions, then posts to Microsoft Teams after my approval.</li>
+        <li>Cut Strapi API filter response time from ~5s to ~1s with a Redis caching layer in Express and a startup sync pipeline.</li>
+        <li>Migrated Strapi CMS from v4 to v5 across dev, staging and production, including 5 custom plugins and all content.</li>
+        <li>Raised mobile Lighthouse from 70 to 97 on a production Next.js page and reduced the main JS bundle from 730 to 187 KiB gzip.</li>
+        <li>Built a reusable lazy-loading pattern for heavy third-party widgets, cutting Total Blocking Time by 500–900 ms.</li>
+        <li>Moved the media pipeline from Cloudflare Images to R2 and updated the Docker Compose infrastructure.</li>
       </ul>
     </div>
 
     <div class="job">
       <div class="job-header">
-        <span class="job-title">Fullstack Developer &nbsp;<span class="job-company">· DevIT Group</span></span>
-        <span class="job-date">2024 - 2025</span>
-      </div>
-      <ul>
-        <li>Reduced API filter response time from ~5s to ~1s by replacing direct Strapi queries with a Redis caching layer via custom Express middleware.</li>
-        <li>Designed data sync pipeline: Strapi → Redis on app startup; all filtering served from in-memory cache without hitting the CMS.</li>
-        <li>Extended Docker Compose infrastructure, added new services to the development environment.</li>
-        <li>Developed new pages and features on Next.js frontend.</li>
-      </ul>
-    </div>
-
-    <div class="job">
-      <div class="job-header">
-        <span class="job-title">Fullstack Mentor &nbsp;<span class="job-company">· GoIT</span></span>
+        <span class="job-title">Full-Stack Mentor &nbsp;<span class="job-company">· GoIT</span></span>
         <span class="job-date">2022 – 2024</span>
       </div>
       <ul>
-        <li>Conducted lectures on HTML/CSS, JavaScript, and Node.js for fullstack development course.</li>
-        <li>Reviewed student code, provided technical feedback, supported 100+ students through the learning process.</li>
+        <li>Mentored 100+ students in HTML/CSS, JavaScript and Node.js, with code reviews and technical assessments.</li>
       </ul>
     </div>
 
     <div class="job">
       <div class="job-header">
-        <span class="job-title">Fullstack Developer &nbsp;<span class="job-company">· Freelance (Side projects)</span></span>
-        <span class="job-date">2022 – Present</span>
-      </div>
-      <ul>
-        <li>Built e-commerce and business web applications for clients using Next.js, Strapi, PostgreSQL, MongoDB, Railway, and Cloudflare.</li>
-      </ul>
-    </div>
-
-    <div class="job">
-      <div class="job-header">
-        <span class="job-title">Frontend Developer &nbsp;<span class="job-company">· Aweb.ru</span></span>
+        <span class="job-title">Full-Stack Developer &nbsp;<span class="job-company">· Freelance</span></span>
         <span class="job-date">2021 – 2022</span>
       </div>
       <ul>
-        <li>Developed UI components and mobile-responsive layouts; worked with various CMS platforms.</li>
+        <li>Built e-commerce and business web apps end to end: Next.js frontend, Strapi/Node.js backend, PostgreSQL and MongoDB, deployed on Railway and Cloudflare.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-title">Frontend Developer &nbsp;<span class="job-company">· Aweb</span></span>
+        <span class="job-date">2021 – 2022</span>
+      </div>
+      <ul>
+        <li>Built UI components and responsive layouts from Figma and integrated the frontend with various CMS platforms.</li>
       </ul>
     </div>
 
@@ -102,51 +91,51 @@
         <span class="job-date">2018 – 2021</span>
       </div>
       <ul>
-        <li>Wrote technical specifications, managed bug tracking and task delegation across development teams for proxysale.com and proxy-seller.com.</li>
+        <li>Wrote technical specifications, managed bug tracking and delegated tasks across development teams.</li>
       </ul>
     </div>
+  </div>
 
+  <!-- AI PROJECTS -->
+  <div class="section">
+    <div class="section-title">AI Projects</div>
+    <p class="summary"><strong>Video editing skill for Claude.</strong> Turns raw gameplay footage into branded vertical Shorts for my YouTube channel, with a cover, titles and descriptions for each platform.</p>
   </div>
 
   <!-- SKILLS -->
   <div class="section">
     <div class="section-title">Technical Skills</div>
     <div class="skills-grid">
-      <span class="label">Languages</span>
-      <span>TypeScript, JavaScript</span>
+      <span class="label">AI</span>
+      <span>Claude Managed Agents, Anthropic SDK, Memory Stores, custom agent tools, RAG, embeddings, reranking, evaluation, Claude Code, Claude skills</span>
 
-      <span class="label">Backend</span>
-      <span>NestJS, Express, Node.js, REST API</span>
+      <span class="label">Languages</span>
+      <span>TypeScript, JavaScript, SQL</span>
 
       <span class="label">Frontend</span>
-      <span>Next.js, React, Tailwind CSS, SASS</span>
+      <span>Next.js, React, SCSS Modules, Tailwind CSS, Core Web Vitals</span>
 
-      <span class="label">Databases</span>
-      <span>PostgreSQL, MongoDB, Redis</span>
+      <span class="label">Backend</span>
+      <span>Node.js, Express, REST API, webhooks, scheduled jobs</span>
 
-      <span class="label">ORM / ODM</span>
-      <span>TypeORM, Mongoose</span>
-
-      <span class="label">Auth</span>
-      <span>JWT, OAuth2 (Google), 2FA (TOTP), RBAC, API Keys</span>
-
-      <span class="label">Testing</span>
-      <span>Jest, Supertest, @nestjs/testing, unit &amp; e2e</span>
+      <span class="label">Data and CMS</span>
+      <span>PostgreSQL, Redis, MongoDB, Mongoose, Strapi v4 and v5</span>
 
       <span class="label">Infrastructure</span>
-      <span>Docker, Docker Compose, Railway, Cloudflare</span>
-
-      <span class="label">CI/CD</span>
-      <span>GitHub Actions</span>
-
-      <span class="label">Other</span>
-      <span>BullMQ, Strapi, Git, Web3 integrations</span>
+      <span>Docker, Docker Compose, GitLab CI/CD, Cloudflare, Railway, Sentry</span>
     </div>
   </div>
 
-  <!-- EDUCATION + LANGUAGES -->
+  <!-- COURSES + LANGUAGES -->
   <div class="two-col">
-  
+    <div class="section">
+      <div class="section-title">Courses</div>
+      <div class="languages">
+        <div>Building with the Claude API, Anthropic Academy (in progress)</div>
+        <div>Claude 101, Anthropic Academy</div>
+      </div>
+    </div>
+
     <div class="section">
       <div class="section-title">Languages</div>
       <div class="languages">
